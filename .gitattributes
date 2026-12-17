@@ -1,0 +1,4 @@
+* text=auto eol=lf
+Briefing.html -text
+Field-Briefing.pdf binary
+Investigation.md -text
